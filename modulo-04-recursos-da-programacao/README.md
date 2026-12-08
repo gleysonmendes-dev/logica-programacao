@@ -1,46 +1,36 @@
-# Módulo 04 – Recursos da Programação
+# Módulo 04 — Recursos da Programação
 
-Estudo dos recursos fundamentais da programação utilizando o VisuAlg.
+Este módulo faz parte da minha jornada de aprendizado em Lógica de Programação, com exercícios práticos desenvolvidos em Portugol utilizando o VisuAlg.
 
-## Conteúdos
+## Conteúdos estudados
 
-- Condicionais
-  - Se Então
-  - Escolha Caso
-  - Condicionais encadeadas
-- Indentação
-- Laços de repetição
-  - Enquanto
-  - Para
-  - Repita Até
-- Arranjos (Arrays)
-  - Homogêneos e Heterogêneos
-  - Vetores
-  - Matrizes
+- Estruturas condicionais: Se/Então e Escolha Caso
+- Estruturas de repetição: Enquanto, Para e Repita Até
+- Vetores
+- Matrizes
 - Funções
 - Funções recursivas
-- Introdução à complexidade de algoritmos
+- Complexidade de algoritmos
 
-## Progresso
+## Prática e exercícios
 
-### Condicionais
+Neste módulo foram desenvolvidos exercícios envolvendo:
 
-- [x] Se Então
-- [x] Escolha Caso
-- [x] Condicionais encadeadas
+- Manipulação e consulta de vetores.
+- Armazenamento e processamento de dados utilizando matrizes.
+- Criação e utilização de funções.
+- Aplicação de recursividade em algoritmos.
+- Análise da complexidade de algoritmos.
+- Resolução de problemas utilizando estruturas de programação.
 
-### Exercícios
+Também participei, junto ao grupo de estudos, do desenvolvimento de um sistema de tabulação de notas escolares utilizando matrizes.
 
-Foram realizados 10 exercícios práticos envolvendo estruturas condicionais.
+## Tecnologias e ferramentas
 
-## Exercício de fechamento — Bhaskara
+- Portugol
+- VisuAlg
+- Git e GitHub
 
-- [x] Implementação da fórmula de Bhaskara
-- [x] Validação do coeficiente A
-- [x] Tratamento de delta negativo, zero e positivo
-- [x] Testes dos diferentes cenários
+## Objetivo
 
-**Arquivo:** `algoritmos/calculadora_bhaskara.alg`
-
-**Aprendizados:** condicionais encadeadas, operadores
-matemáticos, validação de dados e tratamento de casos.
+Consolidar os fundamentos da lógica de programação e desenvolver o raciocínio algorítmico por meio da resolução de problemas práticos.
